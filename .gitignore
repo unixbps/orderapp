@@ -1,0 +1,39 @@
+# .NET build artifacts
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Entity Framework migrations history (optional, keep only latest if needed)
+# Migrations/*.Designer.cs
+# Migrations/*.cs
+# !Migrations/AppDbContextModelSnapshot.cs
+
+# Docker
+*.pid
+*.seed
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Others
+*.swp
+*.tmp
+
+# Ignore secrets
+appsettings.*.json
+!appsettings.json

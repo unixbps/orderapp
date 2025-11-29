@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotnetPostgresApp", "DotnetPostgresApp\DotnetPostgresApp.csproj", "{20782625-6BA6-1B6B-401A-B7CCA459ADCA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20782625-6BA6-1B6B-401A-B7CCA459ADCA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20782625-6BA6-1B6B-401A-B7CCA459ADCA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20782625-6BA6-1B6B-401A-B7CCA459ADCA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20782625-6BA6-1B6B-401A-B7CCA459ADCA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9C2A666-D0FF-49A1-BF18-44980A59C62F}
+	EndGlobalSection
+EndGlobal
